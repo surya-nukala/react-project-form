@@ -44,7 +44,7 @@ body{
 }
 .container .input-field p{
   font-size: 12px;
-  color: pink;
+  color: red;
   margin-top: 5px;
 } 
 .success{
